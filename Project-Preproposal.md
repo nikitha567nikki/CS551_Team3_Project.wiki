@@ -2,9 +2,9 @@
 __________________________________________________________________________________________________________________________
 **Team-3**
         SIRISHA RELLA - 43
-	NIKITHA PATEEL -39
-	RAJESHWARI CHOLLETI – 08
-	VINEETH DUDIPALLI – 11
+        NIKITHA PATEEL -39
+        RAJESHWARI CHOLLETI – 08
+        VINEETH DUDIPALLI – 11
 __________________________________________________________________________________________________________________________
 ## **Project goal:**
 The main goal of the project is to facilitate the user work in creating, searching and retrieving the image collections based on metadata, author and category.
