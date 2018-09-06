@@ -36,20 +36,8 @@ Developing an open source application that ease the users work in digital data l
 
 
 # **Project Plan**
-![](https://github.com/srnk2/CS551_Team3_Project/blob/master/ASE%20Project/Homepage-US1.PNG)
 
-![](https://github.com/srnk2/CS551_Team3_Project/blob/master/ASE%20Project/OAuth%20login-%20US2.PNG)
+![](https://github.com/srnk2/CS551_Team3_Project/blob/master/ASE%20Project/ASE%20-1.PNG)
 
-![](https://github.com/srnk2/CS551_Team3_Project/blob/master/ASE%20Project/Front%20end%20design-US3.PNG)
+![](https://github.com/srnk2/CS551_Team3_Project/blob/master/ASE%20Project/ASE%202.PNG)
 
-![](https://github.com/srnk2/CS551_Team3_Project/blob/master/ASE%20Project/Uploading%20func-US4.PNG)
-
-
-
-
-
-![](https://github.com/srnk2/CS551_Team3_Project/blob/master/ASE%20Project/Diaplaying%20in%20front%20end-US%205.PNG)
-
-![](https://github.com/srnk2/CS551_Team3_Project/blob/master/ASE%20Project/Deployment-US11.PNG)
-
-![](https://github.com/srnk2/CS551_Team3_Project/blob/master/ASE%20Project/Burndown%20Chart.PNG)
