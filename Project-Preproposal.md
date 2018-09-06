@@ -1,10 +1,11 @@
 **Project**: CONTENT DATA MANEGEMENT SYSTEM 
 __________________________________________________________________________________________________________________________
 **Team-3**
-        SIRISHA RELLA - 43
-        NIKITHA PATEEL -39
-        RAJESHWARI CHOLLETI – 08
-        VINEETH DUDIPALLI – 11
+
+* SIRISHA RELLA - 43
+* NIKITHA PATEEL -39 
+* RAJESHWARI CHOLLETI – 08 
+* VINEETH DUDIPALLI – 11
 __________________________________________________________________________________________________________________________
 ## **Project goal:**
 The main goal of the project is to facilitate the user work in creating, searching and retrieving the image collections based on metadata, author and category.
@@ -23,9 +24,10 @@ Following are the key benefits of the application:
 Developing an open source application that ease the users work in digital data lifecycle management. 
 
 ### **System features**:
-•	Searching and retrieving digital data
-•	Uploading digital data
-•	IIIF complaint image server 
+
+* Searching and retrieving digital data 
+* Uploading digital data
+* IIIF complaint image server 
 
 **Bibliography**:
 https://digital.library.vcu.edu/digital/collection/opr/search/page/1
