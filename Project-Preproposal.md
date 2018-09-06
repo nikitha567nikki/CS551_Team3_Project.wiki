@@ -30,6 +30,6 @@ Developing an open source application that ease the users work in digital data l
 * IIIF complaint image server 
 
 **Bibliography**:
-https://digital.library.vcu.edu/digital/collection/opr/search/page/1
-https://omeka.org/
-http://collectiveaccess.org/
+* https://digital.library.vcu.edu/digital/collection/opr/search/page/1
+* https://omeka.org/
+* http://collectiveaccess.org/
