@@ -25,9 +25,10 @@ Developing an open source application that ease the users work in digital data l
 
 ### **System features**:
 
-* Searching and retrieving digital data 
-* Uploading digital data
-* IIIF complaint image server 
+* User should be able to login into the system using OAuth.
+* User should be able to upload the digital data into server.
+* User should have search functionality based on metadata, author and any other keywords.
+* User should be able to see the search results in the application.
 
 **Bibliography**:
 * https://digital.library.vcu.edu/digital/collection/opr/search/page/1
