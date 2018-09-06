@@ -1,25 +1,31 @@
-Project: CONTENT DATA MANEGEMENT SYSTEM 
-Team-3 SIRISHA RELLA - 43
+**Project**: CONTENT DATA MANEGEMENT SYSTEM 
+**Team-3** SIRISHA RELLA - 43
 	NIKITHA PATEEL -39
 	RAJESHWARI CHOLLETI – 08
 	VINEETH DUDIPALLI – 11
-Project goal:
+__________________________________________________________________________________________________________________________
+## **Project goal:**
 The main goal of the project is to facilitate the user work in creating, searching and retrieving the image collections based on metadata, author and category.
-Motivation:
+
+### **Motivation**:
 We have friends who gets panicked when they get some allergy/infection and they are not aware how critical it is.  To overcome this problem and to ease the peoples lives by providing digital information we have come up with this idea. The project comprises of different kind of health data. 
-Significance:
+
+### **Significance**:
 Following are the key benefits of the application:
 1.	This application can be used by non-technical minds and can be accessible from anywhere.
 2.	It can be used by any size of business associations.
 3.	It is an open source project.
 4.	It has collaboration environment for content sharing.
-Objective:
+
+### **Objective**:
 Developing an open source application that ease the users work in digital data lifecycle management. 
-System features:
+
+### **System features**:
 •	Searching and retrieving digital data
 •	Uploading digital data
 •	IIIF complaint image server 
-Bibliography:
+
+**Bibliography**:
 https://digital.library.vcu.edu/digital/collection/opr/search/page/1
 https://omeka.org/
 http://collectiveaccess.org/
