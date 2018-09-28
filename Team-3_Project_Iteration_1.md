@@ -78,6 +78,8 @@ If the user is new to the application or never used the application he should re
 
 ![](https://github.com/RajeshwariCh/CS-5551_Team3_Project/blob/master/Screenshots/RegPage.PNG)
 
+### Login Page:
+
 If user has an account he can login with valid credentials
 
 ![](https://github.com/RajeshwariCh/CS-5551_Team3_Project/blob/master/Screenshots/LoginPage.PNG)
