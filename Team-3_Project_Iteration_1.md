@@ -27,7 +27,7 @@ Developing an open source application that ease the users work in digital data l
 * User will be able to upload the images with meta data.
 * The meta data includes Prescription,Laboratory Reports,billing information(Cost of diagnosis).
 
-#First Increment Report:
+# First Increment Report:
 
 ### Existing Services/REST API : 
 * Fire base AP
@@ -49,15 +49,16 @@ Developing an open source application that ease the users work in digital data l
 
 ![](https://github.com/RajeshwariCh/CS-5551_Team3_Project/blob/master/Screenshots/Architecture1.png) 
 
-#Testing
+# Testing
 ![](https://github.com/srnk2/CS551_Team3_Project/blob/master/ASE_Project_Increment_1/testcase.JPG) 
 
 # Implementation:
 Created application in Web Storm which has login page and registration page where user can register to use the services provided in the application.User can upload images with metadata.
 
+# Code Snippet:
+### Fire base API key:
 ![](https://github.com/RajeshwariCh/CS-5551_Team3_Project/blob/master/Screenshots/firebaseAPIKey.PNG)
 
-# Code Snippet:
 ### Firebase API for storing registration data.
 
 ![](https://github.com/RajeshwariCh/CS-5551_Team3_Project/blob/master/Screenshots/firebaseRegDetails.PNG)
@@ -71,7 +72,7 @@ Created application in Web Storm which has login page and registration page wher
 ![]https://github.com/RajeshwariCh/CS-5551_Team3_Project/blob/master/Screenshots/firebaseImgStorage.PNG
 
 
-###Registration Page:
+### Registration Page:
 
 If the user is new to the application or never used the application he should register using registration page or user can login using Google account
 
@@ -88,12 +89,13 @@ After Login user will be redirected to the Home page.
 
 ![](https://github.com/RajeshwariCh/CS-5551_Team3_Project/blob/master/Screenshots/HomePage.PNG)
 
-###Firebase Database:
+### Firebase Database:
 
 It is used to store the user information to validate the login Credentials.
+
 ![](https://github.com/RajeshwariCh/CS-5551_Team3_Project/blob/master/Screenshots/firebaseRegData.PNG)
 
-###Firebase Storage:
+### Firebase Storage:
 
 It is used to store the images.
 
@@ -101,7 +103,7 @@ It is used to store the images.
 
 ### Project Management: Implementation Status Report: Work Completed:
 
-Login Page – Login Page is the first page of the application where user will be able to login with his username and password and if the user is new to the application he can register with registration page or he can login using Google.
+Login Page is where user will be able to login with his username and password and if the user is new to the application he can register with registration page or he can login using Google.
 The data of the user is stored in the Fire base database. The images which are uploaded by the user are stored in the Fire base Storage.
 
 ### Work Completed:
@@ -120,7 +122,7 @@ Meta data should be added to the uploaded images.
 API that pulls details from the images(prescription).
 Search functionality that displays images based on the search criteria. 
 
-###Zen Hub:
+### Zen Hub:
 **Story Board:**
 
 ![](https://github.com/RajeshwariCh/CS-5551_Team3_Project/blob/master/Screenshots/zen1.PNG)
