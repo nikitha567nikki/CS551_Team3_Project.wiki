@@ -69,7 +69,7 @@ Created application in Web Storm which has login page and registration page wher
 
 ### Firebase API to store images
 
-![]https://github.com/RajeshwariCh/CS-5551_Team3_Project/blob/master/Screenshots/firebaseImgStorage.PNG
+![](https://github.com/RajeshwariCh/CS-5551_Team3_Project/blob/master/Screenshots/firebaseImgStorage.PNG)
 
 
 ### Registration Page:
@@ -127,11 +127,11 @@ Search functionality that displays images based on the search criteria.
 
 ![](https://github.com/RajeshwariCh/CS-5551_Team3_Project/blob/master/Screenshots/zen1.PNG)
 
-###Sprint Burndown Chart
+### Sprint Burndown Chart
 
 ![](https://github.com/RajeshwariCh/CS-5551_Team3_Project/blob/master/Screenshots/burn.PNG)
 
-###Reference:
+### Reference:
 
 * https://www.youtube.com/watch?v=F6UWb9FNnj4
 * https://firebase.google.com/docs/web/setup?authuser=0
