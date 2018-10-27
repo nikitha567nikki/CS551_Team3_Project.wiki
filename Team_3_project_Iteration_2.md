@@ -39,21 +39,17 @@ It has collaboration environment for content sharing.
 
 **Class Diagram**
 
-![](https://github.com/RajeshwariCh/CS-5551_Team3_Project/blob/master/Screenshots/Class%20Diagram.png)
+![](https://github.com/srnk2/CS551_Team3_Project/blob/master/ASE_Project_Increment_2/ASE_PROJECT/ClassDiagram.PNG)
 
-**Sequence Diagram**
+**Activity Diagram**
 
-![](https://github.com/RajeshwariCh/CS-5551_Team3_Project/blob/master/Screenshots/Sequence%20Diagram.png)
-
-**Architecture Diagram**
-
-![](https://github.com/RajeshwariCh/CS-5551_Team3_Project/blob/master/Screenshots/Architecture1.png) 
+![](https://github.com/srnk2/CS551_Team3_Project/blob/master/ASE_Project_Increment_2/ASE_PROJECT/Activity%20Diagram.PNG)
 
 # Testing
 ![](https://github.com/srnk2/CS551_Team3_Project/blob/master/ASE_Project_Increment_1/testcase.JPG) 
 
 # Implementation:
-Created application in Web Storm which has login page and registration page where user can register to use the services provided in the application.User can upload images with metadata.
+Created application in Web Storm which has login page and registration page where user can register to use the services provided in the application.User can upload images of the disease(lab,X ray) reports and prescription. The text from prescription is extracted and stored in firebase as meta data. QR code is set to the metadata. User can access information based on the meta data. Implemented search functionality to filter data based on the searched key word.
 
 # Code Snippet:
 ### Fire base Storage of Images with Meta Data:
