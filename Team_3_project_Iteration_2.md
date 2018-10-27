@@ -51,14 +51,13 @@ It has collaboration environment for content sharing.
 # Implementation:
 Created application in Web Storm which has login page and registration page where user can register to use the services provided in the application.User can upload images of the disease(lab,X ray) reports and prescription. The text from prescription is extracted and stored in firebase as meta data. QR code is set to the metadata. User can access information based on the meta data. Implemented search functionality to filter data based on the searched key word.
 
-# Code Snippet:
 ### Fire base Storage of Images with Meta Data:
 ![](https://github.com/srnk2/CS551_Team3_Project/blob/master/ASE_Project_Increment_2/ASE_PROJECT/Firebase.PNG)
 
 ### Tesseract APIfor OCR:
 Extracted the text in the images and stored it in the Firebase data base
 
-![](https://github.com/srnk2/CS551_Team3_Project/blob/master/ASE_Project_Increment_2/ASE_PROJECT/ocr.PNG)
+![](https://github.com/srnk2/CS551_Team3_Project/blob/master/ASE_Project_Increment_2/ASE_PROJECT/TestCases.PNG)
 
 ### Profile Info:
 
@@ -99,8 +98,8 @@ Implemented the search functionality so that user can retrieve details based on 
 * Vineeth - Search API and Session timeout.
 
 ### Work To be Completed:
-Clarifie API for Organ Recognition.
-Four Square API to get nearest hospitals. 
+* Clarifie API for Organ Recognition.
+* Four Square API to get nearest hospitals. 
 
 ### Zen Hub:
 **Story Board:**
