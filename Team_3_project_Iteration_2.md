@@ -93,9 +93,9 @@ Implemented the search functionality so that user can retrieve details based on 
 
 ### Responsibility and Time Taken: 
 * Sirisha – Retrieval of images from firebase storage and displayed it in the front end. Profile info using local storage and contact page
-* Nikitha -Extracted Meta data form the images using tesseract api and stored it in the firebase database 
+* Nikitha -Extracted Meta data form the images using tesseract api and stored it in the firebase database,Documentation
 * Rajeshwari – Implemented QR Code API for Meta Data
-* Vineeth - Search API and Session timeout.
+* Vineeth - Search API and Session timeout,UML Diagrams
 
 ### Work To be Completed:
 * Clarifie API for Organ Recognition.
@@ -113,6 +113,7 @@ Implemented the search functionality so that user can retrieve details based on 
 
 * https://www.youtube.com/watch?v=F6UWb9FNnj4
 * https://firebase.google.com/docs/web/setup?authuser=0
+* https://github.com/naptha/tesseract.js#tesseractjs
 * https://www.w3schools.com/
 
 
