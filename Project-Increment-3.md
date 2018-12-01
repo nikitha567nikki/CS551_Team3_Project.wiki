@@ -48,6 +48,7 @@ It has collaboration environment for content sharing.
 
 # Testing
 ![](https://github.com/srnk2/CS551_Team3_Project/blob/master/ASE_Project_Increment_1/testcase.JPG) 
+![](https://github.com/srnk2/CS551_Team3_Project/blob/master/session/Testcase1.PNG)
 
 # Implementation:
 Created application in Web Storm which has login page and registration page where user can register to use the services provided in the application.User can upload images of the disease(lab,X ray) reports and prescription. The text from prescription is extracted and stored in firebase as meta data. QR code is set to the metadata. User can access information based on the meta data. Implemented search functionality to filter data based on the searched key word. Displayed near by Hospitals.Added my uploads to User Profile.
@@ -94,6 +95,28 @@ To Upload the images and meta data
 ## Near By Hospitals:
 ![](https://github.com/srnk2/CS551_Team3_Project/blob/master/hosp%20code.JPG)
 
+## Session timeout in various pages:
+![](https://github.com/srnk2/CS551_Team3_Project/blob/master/session/OAuthmain.png)
+
+
+
+![](https://github.com/srnk2/CS551_Team3_Project/blob/master/session/OAuthloggedin.png)
+
+
+
+![](https://github.com/srnk2/CS551_Team3_Project/blob/master/session/contactsession.png)
+
+
+
+![](https://github.com/srnk2/CS551_Team3_Project/blob/master/session/homesession.png)
+
+
+
+![](https://github.com/srnk2/CS551_Team3_Project/blob/master/session/contentsession.png)
+
+## Session Code
+![](https://github.com/srnk2/CS551_Team3_Project/blob/master/session/codesession.png)
+
 ### Project Management: Implementation Status Report: Work Completed:
 
 Update the contact page with the contact details. Uploaded images to the Fire base database with the metadata.The meta data is extracted from the images using the Tesseract api. The data we are getting from the tesseract api are stored in the QR Code.Once the user scans the code he will get the required data. Implemented the search functionality to retrieve data based on the keywords. Displayed near by Hospitals. Added my uploads to User Profile.
@@ -107,14 +130,14 @@ Re-Login
 ### Responsibility and Time Taken: 
 * Sirisha –Added My Uploads to the User Profile, UI Modifications
 * Nikitha - Displayed nearby Hospitals using Four Square API, UI Modifications
+* Rajeshwari, Vineeth - OAuth logout , Session OAuth logout
 
 ### Zen Hub:
 **Story Board:**
 ![](https://github.com/srnk2/CS551_Team3_Project/blob/master/ASE_Project_Increment_2/ASE_PROJECT/Zenhub.PNG)
 
 ### Sprint Burndown Chart
-
-![](https://github.com/srnk2/CS551_Team3_Project/blob/master/ASE_Project_Increment_2/ASE_PROJECT/Burndown%20Report.PNG)
+![](https://github.com/srnk2/CS551_Team3_Project/blob/master/session/burndown.PNG)
 
 ### Reference:
 
