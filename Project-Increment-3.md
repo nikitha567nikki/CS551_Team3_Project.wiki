@@ -44,7 +44,7 @@ It has collaboration environment for content sharing.
 
 **Activity Diagram**
 
-https://github.com/srnk2/CS551_Team3_Project/blob/master/session/ASE%20project%20image1.png
+![](https://github.com/srnk2/CS551_Team3_Project/blob/master/session/ASE%20project%20image1.png)
 
 # Testing
 ![](https://github.com/srnk2/CS551_Team3_Project/blob/master/ASE_Project_Increment_1/testcase.JPG) 
