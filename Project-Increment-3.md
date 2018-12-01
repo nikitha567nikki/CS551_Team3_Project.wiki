@@ -91,7 +91,8 @@ To Upload the images and meta data
 ## OAuth
 ![](https://github.com/srnk2/CS551_Team3_Project/blob/master/session/OAuth%20login%20updated.png)
 
-https://github.com/srnk2/CS551_Team3_Project/blob/master/session/OAuth%20LoggedIn.PNG
+## OAuth Loggedin
+![](https://github.com/srnk2/CS551_Team3_Project/blob/master/session/OAuth%20LoggedIn.PNG)
 
 ## Session timeout in various pages:
 ![](https://github.com/srnk2/CS551_Team3_Project/blob/master/session/session%20timeout%201%20updated.png)
