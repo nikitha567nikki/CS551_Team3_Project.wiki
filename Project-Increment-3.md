@@ -129,10 +129,10 @@ To Upload the images and meta data
 
 ### Zen Hub:
 **Story Board:**
-![](https://github.com/srnk2/CS551_Team3_Project/blob/master/ASE_Project_Increment_2/ASE_PROJECT/Zenhub.PNG)
+![](https://github.com/srnk2/CS551_Team3_Project/blob/master/session/story%20board.PNG)
 
 ### Sprint Burndown Chart
-![](https://github.com/srnk2/CS551_Team3_Project/blob/master/session/burndown.PNG)
+https://github.com/srnk2/CS551_Team3_Project/blob/master/session/burndown%20chart.PNG
 
 ### Reference:
 
