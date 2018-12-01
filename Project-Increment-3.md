@@ -51,7 +51,7 @@ It has collaboration environment for content sharing.
 
 # Implementation:
 Created application in Web Storm which has login page and registration page where user can register to use the services provided in the application.User can upload images of the disease(lab,X ray) reports and prescription. The text from prescription is extracted and stored in firebase as meta data. QR code is set to the metadata. User can access information based on the meta data. Implemented search functionality to filter data based on the searched key word. Displayed near by Hospitals.Added my uploads to User Profile.
-After the user logs out of application, the user is logged out of the 
+After the user logs out of application, the user is signed out of application OAuth but not from the actual gmail and when session out occurs the same thing occurs. All this are tested when end user logged in via OAuth.   
 
 ## Output:
 ## Near By Hospitals:
