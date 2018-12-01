@@ -132,7 +132,7 @@ To Upload the images and meta data
 ![](https://github.com/srnk2/CS551_Team3_Project/blob/master/session/story%20board.PNG)
 
 ### Sprint Burndown Chart
-https://github.com/srnk2/CS551_Team3_Project/blob/master/session/burndown%20chart.PNG
+![](https://github.com/srnk2/CS551_Team3_Project/blob/master/session/burndown%20chart.PNG)
 
 ### Reference:
 
