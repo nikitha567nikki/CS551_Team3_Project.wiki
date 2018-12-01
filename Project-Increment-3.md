@@ -106,8 +106,11 @@ To Upload the images and meta data
 ## Near By Hospitals:
 ![](https://github.com/srnk2/CS551_Team3_Project/blob/master/hosp%20code.JPG)
 
-## Session Code
-![](https://github.com/srnk2/CS551_Team3_Project/blob/master/session/codesession.png)
+## OAuth Logout
+https://github.com/srnk2/CS551_Team3_Project/blob/master/session/OAuth%20Logout%20snippet.PNG
+
+## OAuth Session Logout 
+https://github.com/srnk2/CS551_Team3_Project/blob/master/session/OAuth%20Session%20Logout%20snippet.PNG
 
 ### Project Management: Implementation Status Report: 
 ### Work Completed:
