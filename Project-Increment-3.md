@@ -105,8 +105,8 @@ Oauth Session Logout
 Re-Login
 
 ### Responsibility and Time Taken: 
-* Sirisha –Added My Uploads to the User Profile
-* Nikitha - Displayed nearby Hospitals using Four Square API.
+* Sirisha –Added My Uploads to the User Profile, UI Modifications
+* Nikitha - Displayed nearby Hospitals using Four Square API, UI Modifications
 
 ### Zen Hub:
 **Story Board:**
