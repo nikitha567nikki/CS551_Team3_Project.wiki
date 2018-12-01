@@ -88,31 +88,23 @@ To Upload the images and meta data
 ## Login Page:
 ![](https://github.com/srnk2/CS551_Team3_Project/blob/master/Login.JPG)
 
+## Session timeout in various pages:
+![](https://github.com/srnk2/CS551_Team3_Project/blob/master/session/OAuthmain.png)
+
+![](https://github.com/srnk2/CS551_Team3_Project/blob/master/session/OAuthloggedin.png)
+
+![](https://github.com/srnk2/CS551_Team3_Project/blob/master/session/contactsession.png)
+
+![](https://github.com/srnk2/CS551_Team3_Project/blob/master/session/homesession.png)
+
+![](https://github.com/srnk2/CS551_Team3_Project/blob/master/session/contentsession.png)
+
 # Code Snippets:
 ## MyUploads:
 ![](https://github.com/srnk2/CS551_Team3_Project/blob/master/myuploads.JPG)
 
 ## Near By Hospitals:
 ![](https://github.com/srnk2/CS551_Team3_Project/blob/master/hosp%20code.JPG)
-
-## Session timeout in various pages:
-![](https://github.com/srnk2/CS551_Team3_Project/blob/master/session/OAuthmain.png)
-
-
-
-![](https://github.com/srnk2/CS551_Team3_Project/blob/master/session/OAuthloggedin.png)
-
-
-
-![](https://github.com/srnk2/CS551_Team3_Project/blob/master/session/contactsession.png)
-
-
-
-![](https://github.com/srnk2/CS551_Team3_Project/blob/master/session/homesession.png)
-
-
-
-![](https://github.com/srnk2/CS551_Team3_Project/blob/master/session/contentsession.png)
 
 ## Session Code
 ![](https://github.com/srnk2/CS551_Team3_Project/blob/master/session/codesession.png)
