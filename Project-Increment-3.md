@@ -107,10 +107,11 @@ To Upload the images and meta data
 ![](https://github.com/srnk2/CS551_Team3_Project/blob/master/hosp%20code.JPG)
 
 ## OAuth Logout
-https://github.com/srnk2/CS551_Team3_Project/blob/master/session/OAuth%20Logout%20snippet.PNG
+![](https://github.com/srnk2/CS551_Team3_Project/blob/master/session/OAuth%20Logout%20snippet.PNG)
+
 
 ## OAuth Session Logout 
-https://github.com/srnk2/CS551_Team3_Project/blob/master/session/OAuth%20Session%20Logout%20snippet.PNG
+![](https://github.com/srnk2/CS551_Team3_Project/blob/master/session/OAuth%20Session%20Logout%20snippet.PNG)
 
 ### Project Management: Implementation Status Report: 
 ### Work Completed:
