@@ -109,15 +109,12 @@ To Upload the images and meta data
 ## Session Code
 ![](https://github.com/srnk2/CS551_Team3_Project/blob/master/session/codesession.png)
 
-### Project Management: Implementation Status Report: Work Completed:
-
-Update the contact page with the contact details. Uploaded images to the Fire base database with the metadata.The meta data is extracted from the images using the Tesseract api. The data we are getting from the tesseract api are stored in the QR Code.Once the user scans the code he will get the required data. Implemented the search functionality to retrieve data based on the keywords. Displayed near by Hospitals. Added my uploads to User Profile.
-
+### Project Management: Implementation Status Report: 
 ### Work Completed:
-Displayed nearby Hospitals
-Added my Uploads to User Profile
-Oauth Session Logout
-Re-Login
+* Displayed nearby Hospitals
+* Added my Uploads to User Profile
+* Oauth Session Logout
+* OAuth Logout
 
 ### Responsibility and Time Taken: 
 * Sirisha –Added My Uploads to the User Profile, UI Modifications
