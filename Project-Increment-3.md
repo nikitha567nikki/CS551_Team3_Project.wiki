@@ -118,8 +118,8 @@ To Upload the images and meta data
 
 ### Responsibility and Time Taken: 
 * Sirisha –Added My Uploads to the User Profile, UI Modifications
-* Nikitha - Displayed nearby Hospitals using Four Square API, UI Modifications
-* Rajeshwari, Vineeth - OAuth logout , Session OAuth logout
+* Nikitha - Displayed nearby Hospitals using Four Square API, UI Modifications, WIKI
+* Rajeshwari, Vineeth - OAuth logout , Session OAuth logout, WIKI
 
 ### Zen Hub:
 **Story Board:**
