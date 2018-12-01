@@ -88,16 +88,17 @@ To Upload the images and meta data
 ## Login Page:
 ![](https://github.com/srnk2/CS551_Team3_Project/blob/master/Login.JPG)
 
+## OAuth
+![](https://github.com/srnk2/CS551_Team3_Project/blob/master/session/OAuth%20login%20updated.png)
+
+https://github.com/srnk2/CS551_Team3_Project/blob/master/session/OAuth%20LoggedIn.PNG
+
 ## Session timeout in various pages:
-![](https://github.com/srnk2/CS551_Team3_Project/blob/master/session/OAuthmain.png)
+![](https://github.com/srnk2/CS551_Team3_Project/blob/master/session/session%20timeout%201%20updated.png)
 
-![](https://github.com/srnk2/CS551_Team3_Project/blob/master/session/OAuthloggedin.png)
+![](https://github.com/srnk2/CS551_Team3_Project/blob/master/session/session%20timeout%202%20updated.png)
 
-![](https://github.com/srnk2/CS551_Team3_Project/blob/master/session/contactsession.png)
-
-![](https://github.com/srnk2/CS551_Team3_Project/blob/master/session/homesession.png)
-
-![](https://github.com/srnk2/CS551_Team3_Project/blob/master/session/contentsession.png)
+![](https://github.com/srnk2/CS551_Team3_Project/blob/master/session/session%20timeout%203%20updated.png)
 
 # Code Snippets:
 ## MyUploads:
