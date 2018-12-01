@@ -40,11 +40,11 @@ It has collaboration environment for content sharing.
 
 **Class Diagram**
 
-![](https://github.com/srnk2/CS551_Team3_Project/blob/master/ASE_Project_Increment_2/ASE_PROJECT/ClassDiagram.PNG)
+![](https://github.com/srnk2/CS551_Team3_Project/blob/master/session/ASE%20Project%20image3.png)
 
 **Activity Diagram**
 
-![](https://github.com/srnk2/CS551_Team3_Project/blob/master/ASE_Project_Increment_2/ASE_PROJECT/Activity%20Diagram.PNG)
+https://github.com/srnk2/CS551_Team3_Project/blob/master/session/ASE%20project%20image1.png
 
 # Testing
 ![](https://github.com/srnk2/CS551_Team3_Project/blob/master/ASE_Project_Increment_1/testcase.JPG) 
