@@ -56,64 +56,56 @@ After the user logs out of application, the user is signed out of application OA
 ## Output:
 ## Near By Hospitals:
 
-![](https://github.com/srnk2/CS551_Team3_Project/blob/master/Hospitals.JPG)
+![](https://github.com/NikithaPateel/CS551_Team3_Project/blob/master/Hospitals.JPG)
 
 ## My Uploads:
 ## Profile 1:
-
-![](https://github.com/srnk2/CS551_Team3_Project/blob/master/rella%20uploads.JPG)
+![](https://github.com/NikithaPateel/CS551_Team3_Project/blob/master/rella%20uploads.JPG)
 
 ## Profile 2:
-
-![](https://github.com/srnk2/CS551_Team3_Project/blob/master/sai%20uploads.JPG)
+![](https://github.com/NikithaPateel/CS551_Team3_Project/blob/master/sai%20uploads.JPG)
 
 ## Content Page:
 Displaying the content of all users
-
-![](https://github.com/srnk2/CS551_Team3_Project/blob/master/content.JPG)
+![](https://github.com/NikithaPateel/CS551_Team3_Project/blob/master/content.JPG)
 
 ## Home Page:
 To Upload the images and meta data
-
-![](https://github.com/srnk2/CS551_Team3_Project/blob/master/home.JPG)
+![](https://github.com/NikithaPateel/CS551_Team3_Project/blob/master/home.JPG)
 
 ## Profile Info:
-
-![](https://github.com/srnk2/CS551_Team3_Project/blob/master/rella%20profile.JPG)
+![](https://github.com/NikithaPateel/CS551_Team3_Project/blob/master/sai%20profile.JPG)
 
 ## Contact Page:
-
-![](https://github.com/srnk2/CS551_Team3_Project/blob/master/contact.JPG)
+![](https://github.com/NikithaPateel/CS551_Team3_Project/blob/master/contact.JPG)
 
 ## Login Page:
-![](https://github.com/srnk2/CS551_Team3_Project/blob/master/Login.JPG)
+![](https://github.com/NikithaPateel/CS551_Team3_Project/blob/master/Login.JPG)
 
 ## OAuth
 ![](https://github.com/srnk2/CS551_Team3_Project/blob/master/session/OAuth%20login%20updated.png)
 
 ## OAuth Loggedin
-![](https://github.com/srnk2/CS551_Team3_Project/blob/master/session/OAuth%20LoggedIn.PNG)
+![](https://github.com/NikithaPateel/CS551_Team3_Project/blob/master/session/OAuth%20LoggedIn.PNG)
 
 ## Session timeout in various pages:
-![](https://github.com/srnk2/CS551_Team3_Project/blob/master/session/session%20timeout%201%20updated.png)
+![](https://github.com/NikithaPateel/CS551_Team3_Project/blob/master/session/session%20timeout%201%20updated.png)
 
-![](https://github.com/srnk2/CS551_Team3_Project/blob/master/session/session%20timeout%202%20updated.png)
-
-![](https://github.com/srnk2/CS551_Team3_Project/blob/master/session/session%20timeout%203%20updated.png)
+![](https://github.com/NikithaPateel/CS551_Team3_Project/blob/master/session/session%20timeout%202%20updated.png)
 
 # Code Snippets:
 ## MyUploads:
-![](https://github.com/srnk2/CS551_Team3_Project/blob/master/myuploads.JPG)
+https://github.com/NikithaPateel/CS551_Team3_Project/blob/master/myuploads.JPG
 
 ## Near By Hospitals:
-![](https://github.com/srnk2/CS551_Team3_Project/blob/master/hosp%20code.JPG)
+![](https://github.com/NikithaPateel/CS551_Team3_Project/blob/master/hosp%20code.JPG)
 
 ## OAuth Logout
-![](https://github.com/srnk2/CS551_Team3_Project/blob/master/session/OAuth%20Logout%20snippet.PNG)
+![](https://github.com/NikithaPateel/CS551_Team3_Project/blob/master/session/OAuth%20Logout%20snippet.PNG)
 
 
 ## OAuth Session Logout 
-![](https://github.com/srnk2/CS551_Team3_Project/blob/master/session/OAuth%20Session%20Logout%20snippet.PNG)
+![](https://github.com/NikithaPateel/CS551_Team3_Project/blob/master/session/OAuth%20Session%20Logout%20snippet.PNG)
 
 ### Project Management: Implementation Status Report: 
 ### Work Completed:
